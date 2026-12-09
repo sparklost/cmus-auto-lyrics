@@ -332,7 +332,7 @@ def parser():
     parser.add_argument(
         "--nobuild",
         action="store_true",
-        help="only configure environment, but dont build endcord",
+        help="only configure environment, but dont build",
     )
     parser.add_argument(
         "--print-cmd",
